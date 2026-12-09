@@ -505,7 +505,14 @@
             align-items: flex-start;
             gap: 10px;
             margin-bottom: 8px;
+            flex-direction: column;
         }
+
+         @media(max-width:860px) {
+              .entry-header {
+                          flex-direction: row;
+              }
+         }
         .entry-title {
             font-size: 1.05rem;
             font-weight: 600;
